@@ -7,6 +7,8 @@
 
 **Gift wraps nobody can trace, sent whether or not you have anything to say.**
 
+**Needs:** Node.js 22+ or a browser. Nostr relays to post and read gift wraps, and Nostr keys. No money, no account.
+
 A NIP-59 gift wrap already hides the sender, pads the content and randomises the timestamp. One thing still gives the game away: the `p` tag names the recipient. This library replaces it.
 
 - **Rendezvous keys.** Two people derive a fresh keypair per drop from their shared secret: one per hour, per direction, per message. The wrap's `p` tag is that key. It is a valid key, so every relay stores the wrap, and neither identity appears on the event. A sender draws each key from the hour's unused ones, so a second message in an hour looks exactly like a filler; what that promise rests on is below.

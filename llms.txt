@@ -5,6 +5,8 @@
 > replaces that tag with a per-epoch rendezvous key derived from a shared
 > secret, so neither party's identity appears on the event.
 
+Needs: Node.js 22+ or a browser. Nostr relays to post and read gift wraps, and Nostr keys. No money, no account.
+
 Both sides derive the same sequence of one-time keys per hour, per
 direction, per message. A sender sends one wrap per interval whether or
 not it has anything to say, so real drops and fillers are indistinguishable
